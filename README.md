@@ -69,6 +69,12 @@ keytool -genkeypair -v -keystore release.keystore -alias twistcubee \
 
 原版 Twist Cubee 为 MIT（作者 zk-haunt）。本仓库的补丁源码同样 MIT；发布时请保留原版作者署名与 MIT 声明，并说明为第三方修改版。
 
+### 关于签名 key（重要）
+
+- 仓库里**不要提交 keystore / 密码**（`.gitignore` 已排除 `*.keystore`、`build/`、`tools/`）。
+- 密码已从旧的 `android` 换成强随机密码（同 key 同证书 SHA-256 `77:C2:92:…:14:93`，不影响覆盖升级）。
+- 公开仓库里若历史提交过旧 keystore：用 `git filter-repo` 清历史，或直接弃用换新 key（换 key 后旧安装需卸载重装）。
+
 ---
 
 # Twist Cubee Chinese Tree Edition (patch repository)

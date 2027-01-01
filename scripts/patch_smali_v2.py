@@ -88,4 +88,15 @@ if 'syncFreePlay' not in s:
     wr(p, s)
 print('[ok] MainActivity.F syncFreePlay')
 
+
+# 7) a/x: the old X (Twitter) row becomes Julian-Cove's GitHub row (中文树版)
+p = 'a/x.smali'
+s = rd(p)
+if 'github.com/' in s and 'const-string v10, "@"' in s:
+    s = s.replace('    const-string v10, "@"\n', '    const-string v10, "github.com/"\n', 1)
+    s = s.replace('    const-string v13, "https://x.com/"\n', '    const-string v13, "https://github.com/"\n', 1)
+    s = s.replace('    const v13, 0x7f04002f\n', '    const v13, 0x7f04001f\n', 1)
+    wr(p, s)
+print('[ok] a/x my GitHub row')
+
 print('V2 PATCHES APPLIED')
