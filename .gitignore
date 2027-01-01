@@ -1,0 +1,7 @@
+work/
+build/
+tools/
+base.apk
+*.keystore
+*.jks
+__pycache__/
