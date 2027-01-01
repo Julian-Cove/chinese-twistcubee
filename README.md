@@ -7,6 +7,13 @@
 - 新增 `classes2.dex`：`app.twistcubee.tree.*`（Java 编译后 D8 生成）
 - 直接重写 `resources.arsc` 全局字符串池做中文（不依赖 aapt2）
 
+
+<p align="center">
+  <img src="docs/screenshots/home.jpg" width="240" alt="中文首页">
+  <img src="docs/screenshots/tree.jpg" width="240" alt="走棋树">
+  <img src="docs/screenshots/saved.jpg" width="240" alt="存档">
+</p>
+
 ## 功能
 
 - 每走一步自动成为走棋树的一个节点；底部常驻 **可交互 tree 图**（圆点=步数，折线=分支），点节点跳回该步继续推演，换个走法即新分支；树无限层/无限分支。
