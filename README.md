@@ -28,7 +28,7 @@
 
 ## 怎么用
 
-1. 到 [Releases](https://github.com/Julian-Cove/twistcubee-cn/releases) 下载 APK。装之前先卸载原版 Twist Cubee（包名相同、签名不同，不卸载装不上）。
+1. 到 [Releases](https://github.com/Julian-Cove/chinese-twistcubee/releases) 下载 APK。装之前先卸载原版 Twist Cubee（包名相同、签名不同，不卸载装不上）。
 2. 正常打乱、还原。每走一步，底部树图就多一个节点。
 3. 点树图上任意节点，魔方跳回那一步；从那里换个走法，就长出一条新分支，老分支还在。
 4. 撤销/重做就是沿着树往回/往前走。
@@ -127,7 +127,7 @@ Kotlin source**; instead it patches the original APK:
 
 ## How to use
 
-1. Download the APK from [Releases](https://github.com/Julian-Cove/twistcubee-cn/releases). Uninstall the original Twist Cubee first (same package name, different signature — Android will refuse otherwise).
+1. Download the APK from [Releases](https://github.com/Julian-Cove/chinese-twistcubee/releases). Uninstall the original Twist Cubee first (same package name, different signature — Android will refuse otherwise).
 2. Scramble and solve as usual. Every move adds a node to the tree graph at the bottom.
 3. Tap any node and the cube jumps back to that move; play a different move from there and a new branch grows, the old one stays.
 4. Undo/redo simply walk back and forth along the tree.
